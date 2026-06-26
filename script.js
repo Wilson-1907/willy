@@ -342,7 +342,7 @@
   const musicLabel = document.getElementById("musicLabel");
   const musicCurtain = document.getElementById("musicCurtain");
   const SONG_TITLE = "I Found the Love";
-  const YT_VIDEO_ID = "JiZ9TJPTHaM";
+  const YT_VIDEO_ID = "cNGjD0VG4R8";
   let ytPlayer = null;
   let ytReady = false;
   let musicUnlocked = false;
